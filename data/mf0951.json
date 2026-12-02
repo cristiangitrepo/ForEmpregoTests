@@ -1,306 +1,1826 @@
 {
-  "titulo": "MF0951 - Programación y JavaScript",
-  "descripcion": "Evaluación de conocimientos sobre fundamentos de programación, algoritmos y JavaScript.",
+  "titulo": "Fundamentos de JavaScript",
+  "descripcion": "Evaluación de conocimientos de programación con JavaScript.",
   "preguntas": [
     {
       "pregunta": "¿Qué estructura comprueba una condición antes de ejecutar el bloque de código y puede no ejecutarlo ninguna vez?",
-      "traduccion": "¿Qué estructura comprueba una condición antes de ejecutar el bloque de código y puede no ejecutarlo ninguna vez?",
       "opciones": [
         {
           "id": 1,
           "enunciado": "while",
-          "traduccion": "Bucle while",
           "correcta": true
         },
         {
           "id": 2,
           "enunciado": "do...while",
-          "traduccion": "Bucle do...while",
           "correcta": false
         },
         {
           "id": 3,
           "enunciado": "for",
-          "traduccion": "Bucle for",
           "correcta": false
         },
         {
           "id": 4,
-          "enunciado": "if",
-          "traduccion": "Estructura condicional if",
+          "enunciado": "if...else",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "El bucle while comprueba primero si la condición es verdadera. Si es falsa desde el principio, el código no se ejecuta."
     },
     {
       "pregunta": "¿Cómo se denomina el proceso mediante el cual se repite un conjunto de instrucciones de un algoritmo o programa?",
-      "traduccion": "¿Cómo se denomina el proceso mediante el cual se repite un conjunto de instrucciones de un algoritmo o programa?",
       "opciones": [
         {
           "id": 1,
           "enunciado": "Declaración",
-          "traduccion": "Declaración de variables",
           "correcta": false
         },
         {
           "id": 2,
-          "enunciado": "Iteración",
-          "traduccion": "Iteración o repetición",
-          "correcta": true
+          "enunciado": "Compilación",
+          "correcta": false
         },
         {
           "id": 3,
           "enunciado": "Asignación",
-          "traduccion": "Asignación de valores",
           "correcta": false
         },
         {
           "id": 4,
-          "enunciado": "Compilación",
-          "traduccion": "Compilación de código",
-          "correcta": false
+          "enunciado": "Iteración",
+          "correcta": true
         }
-      ]
+      ],
+      "explicacion": "La iteración consiste en repetir una o varias instrucciones. Se utiliza para evitar escribir varias veces el mismo código."
     },
     {
       "pregunta": "¿En qué partes de un documento HTML podemos incluir código JavaScript mediante el elemento <script>?",
-      "traduccion": "¿En qué partes de un documento HTML podemos incluir código JavaScript mediante el elemento <script>?",
       "opciones": [
         {
           "id": 1,
-          "enunciado": "En el elemento <head> o en el <body>.",
-          "traduccion": "En la cabecera o en el cuerpo del documento",
-          "correcta": true
+          "enunciado": "Solo en el elemento <head>.",
+          "correcta": false
         },
         {
           "id": 2,
-          "enunciado": "Únicamente en el <head>",
-          "traduccion": "Solo en la cabecera",
+          "enunciado": "Solo en el elemento <body>.",
           "correcta": false
         },
         {
           "id": 3,
-          "enunciado": "Únicamente fuera del documento HTML",
-          "traduccion": "Solo fuera del documento",
-          "correcta": false
+          "enunciado": "En el elemento <head> o en el <body>.",
+          "correcta": true
         },
         {
           "id": 4,
-          "enunciado": "En el elemento <title>",
-          "traduccion": "En el título del documento",
+          "enunciado": "Únicamente en un archivo externo, nunca en el HTML.",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "El elemento <script> puede colocarse tanto en el <head> como en el <body> de un documento HTML."
     },
     {
       "pregunta": "¿Qué método añade un elemento al final de un array llamado colores?",
-      "traduccion": "¿Qué método añade un elemento al final de un array llamado colores?",
       "opciones": [
         {
           "id": 1,
           "enunciado": "colores.pop()",
-          "traduccion": "Método pop",
           "correcta": false
         },
         {
           "id": 2,
           "enunciado": "colores.push()",
-          "traduccion": "Método push",
           "correcta": true
         },
         {
           "id": 3,
           "enunciado": "colores.shift()",
-          "traduccion": "Método shift",
           "correcta": false
         },
         {
           "id": 4,
           "enunciado": "colores.unshift()",
-          "traduccion": "Método unshift",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "El método push() añade uno o varios elementos al final de un array. Por ejemplo, colores.push(\"azul\") añade el elemento \"azul\"."
+    },
+    {
+      "pregunta": "¿Dónde irán insertados los scripts?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Dentro del archivo HTML",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Dentro del archivo CSS",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "En una base de datos",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Dentro de un archivo de imagen",
+          "correcta": false
+        }
+      ],
+      "explicacion": "El código JavaScript puede escribirse directamente en el HTML mediante el elemento <script> o vincularse desde un archivo externo mediante el atributo src del elemento <script src=\"ruta-al-archivo.js\">."
     },
     {
       "pregunta": "¿Cómo se denomina el proceso de creación de una variable?",
-      "traduccion": "¿Cómo se denomina el proceso de creación de una variable?",
       "opciones": [
         {
           "id": 1,
           "enunciado": "Modificación",
-          "traduccion": "Modificación de valor",
           "correcta": false
         },
         {
           "id": 2,
-          "enunciado": "Declaración",
-          "traduccion": "Declaración de variable",
-          "correcta": true
+          "enunciado": "Iteración",
+          "correcta": false
         },
         {
           "id": 3,
-          "enunciado": "Invocación",
-          "traduccion": "Invocación de función",
+          "enunciado": "Ejecución",
           "correcta": false
         },
         {
           "id": 4,
-          "enunciado": "Instanciación",
-          "traduccion": "Instanciación de objetos",
-          "correcta": false
+          "enunciado": "Declaración",
+          "correcta": true
         }
-      ]
+      ],
+      "explicacion": "La declaración consiste en definir o crear una variable dándole, al menos, un nombre, para que pueda utilizarse dentro de un programa."
     },
     {
-      "pregunta": "¿Qué significan las siglas POO?",
-      "traduccion": "¿Qué significan las siglas POO?",
+      "pregunta": "Sabiendo que a = 10, b = 5 y c = 2, ¿qué devuelve la expresión (a > b && b < c)?",
       "opciones": [
         {
           "id": 1,
-          "enunciado": "Programación Orientada a Objetos",
-          "traduccion": "Programación Orientada a Objetos",
-          "correcta": true
+          "enunciado": "true",
+          "correcta": false
         },
         {
           "id": 2,
-          "enunciado": "Proceso Organizado por Ordenador",
-          "traduccion": "Proceso Organizado por Ordenador",
+          "enunciado": "undefined",
           "correcta": false
         },
         {
           "id": 3,
-          "enunciado": "Plataforma de Operaciones Online",
-          "traduccion": "Plataforma de Operaciones Online",
+          "enunciado": "false",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Error de sintaxis",
+          "correcta": false
+        }
+      ],
+      "explicacion": "(10 > 5 → true) y (5 < 2 → false). (true && false → false). Con el operador && todas las condiciones deben ser verdaderas. Si una es falsa, el resultado es false."
+    },
+    {
+      "pregunta": "¿Qué significan las siglas POO?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Programación Operativa Online",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Programación Orientada a Objetos",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Procesamiento Orientado a Operaciones",
           "correcta": false
         },
         {
           "id": 4,
-          "enunciado": "Pautas para Operar Objetos",
-          "traduccion": "Pautas para Operar Objetos",
+          "enunciado": "Programación Ordenada por Orden",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "La Programación Orientada a Objetos es un paradigma de programación que organiza el código mediante objetos que contienen datos (propiedades) y comportamientos (métodos)."
+    },
+    {
+      "pregunta": "¿Cuántas veces se ejecuta el bloque de este bucle? do { console.log(\"Hola\"); } while (false);",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Una vez",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Ninguna vez",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Dos veces",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Infinitas veces",
+          "correcta": false
+        }
+      ],
+      "explicacion": "do...while ejecuta el bloque al menos una vez antes de comprobar la condición."
     },
     {
       "pregunta": "¿Qué operador permite restar un valor a una variable y guardar el resultado en ella?",
-      "traduccion": "¿Qué operador permite restar un valor a una variable y guardar el resultado en ella?",
       "opciones": [
         {
           "id": 1,
           "enunciado": "+=",
-          "traduccion": "Operador de suma y asignación",
           "correcta": false
         },
         {
           "id": 2,
-          "enunciado": "-=",
-          "traduccion": "Operador de resta y asignación",
-          "correcta": true
+          "enunciado": "*=",
+          "correcta": false
         },
         {
           "id": 3,
-          "enunciado": "*=",
-          "traduccion": "Operador de multiplicación y asignación",
+          "enunciado": "=",
           "correcta": false
         },
         {
           "id": 4,
-          "enunciado": "=",
-          "traduccion": "Operador de asignación simple",
+          "enunciado": "-=",
+          "correcta": true
+        }
+      ],
+      "explicacion": "El operador -= resta el valor indicado al valor actual de la variable."
+    },
+    {
+      "pregunta": "¿Qué convención se recomienda habitualmente para nombrar constantes cuyo valor no cambia? Por ejemplo: MAX_INTENTOS o IVA.",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "camelCase",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "PascalCase",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "MAYUSCULAS_CON_GUIONES",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "kebab-case",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "MAYUSCULAS_CON_GUIONES (guiones bajos) se utiliza habitualmente para nombrar constantes cuyos valores se consideran fijos. Se escriben todas las letras en mayúsculas y se separan las palabras mediante guiones bajos."
+    },
+    {
+      "pregunta": "Number(\"hola\"); ¿Qué resultado devuelve en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "0",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "NaN",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "undefined",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "\"hola\"",
+          "correcta": false
+        }
+      ],
+      "explicacion": "La función Number() intenta convertir el contenido recibido en un número. Como \"hola\" no es un número válido, JavaScript devuelve NaN (Not a Number), que significa «no es un número». Compruébese con console.log(typeof Number(\"hola\"));"
     },
     {
       "pregunta": "¿Qué elemento nos permite decir lo mismo que los algoritmos pero a partir de símbolos?",
-      "traduccion": "¿Qué elemento nos permite decir lo mismo que los algoritmos pero a partir de símbolos?",
       "opciones": [
         {
           "id": 1,
           "enunciado": "Diagrama de flujo.",
-          "traduccion": "Diagrama de flujo",
           "correcta": true
         },
         {
           "id": 2,
-          "enunciado": "Hoja de estilos",
-          "traduccion": "Hoja de estilos CSS",
+          "enunciado": "Tabla de variables",
           "correcta": false
         },
         {
           "id": 3,
-          "enunciado": "Estructura condicional",
-          "traduccion": "Estructura condicional",
+          "enunciado": "Documento de requisitos",
           "correcta": false
         },
         {
           "id": 4,
-          "enunciado": "Matriz de datos",
-          "traduccion": "Matriz de datos",
+          "enunciado": "Hoja de cálculo",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "Los diagramas de flujo son una representación gráfica de un algoritmo mediante símbolos conectados por flechas que indican el orden de las operaciones."
     },
     {
-      "pregunta": "¿Qué estructura garantiza que el bloque de código se ejecute al menos una vez, aunque la condición sea falsa?",
-      "traduccion": "¿Qué estructura garantiza que el bloque de código se ejecute al menos una vez, aunque la condición sea falsa?",
+      "pregunta": "¿Qué ocurre en una estructura if...else cuando la condición del if es falsa?",
       "opciones": [
         {
           "id": 1,
-          "enunciado": "while",
-          "traduccion": "Bucle while",
+          "enunciado": "Se ejecuta el código entre las llaves ({}) del if",
           "correcta": false
         },
         {
           "id": 2,
-          "enunciado": "do...while",
-          "traduccion": "Bucle do...while",
+          "enunciado": "Se produce un error",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "No se ejecuta ningún código",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Se ejecuta el código entre las llaves ({}) del else",
+          "correcta": true
+        }
+      ],
+      "explicacion": "El bloque else se ejecuta cuando la condición del if no se cumple, es decir, cuando es falsa."
+    },
+    {
+      "pregunta": "¿Qué operador comprueba si el valor de la izquierda es mayor que el de la derecha?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "<",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": ">=",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": ">",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "==",
+          "correcta": false
+        }
+      ],
+      "explicacion": "> comprueba si el primer valor es estrictamente mayor que el segundo."
+    },
+    {
+      "pregunta": "¿Qué resultado nos devuelve un operador lógico?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Siempre un número",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "El operador lógico nos devuelve como resultado un valor verdadero o falso",
           "correcta": true
         },
         {
           "id": 3,
+          "enunciado": "Siempre un texto",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Un array con todos los valores comparados",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Los operadores lógicos permiten combinar o invertir condiciones y devuelven un resultado booleano: true (verdadero) o false (falso)."
+    },
+    {
+      "pregunta": "¿Para qué se utiliza el método addEventListener() en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Para asociar una función a un evento, como un clic o una pulsación de teclado.",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Para eliminar un evento de un elemento HTML",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Para crear un nuevo elemento HTML",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Para mostrar un mensaje emergente al usuario",
+          "correcta": false
+        }
+      ],
+      "explicacion": "addEventListener() permite detectar eventos en un elemento HTML y ejecutar una función cuando se producen. Por ejemplo, elemento.addEventListener(\"click\", funcion) ejecuta la función cuando el usuario hace clic en el elemento."
+    },
+    {
+      "pregunta": "¿Con qué elemento se recomiendan finalizar las instrucciones en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Con dos puntos (:)",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Con una coma (,)",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Con un punto (.)",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Con el punto y coma (;)",
+          "correcta": true
+        }
+      ],
+      "explicacion": "En JavaScript, el punto y coma (;) se utiliza para indicar el final de una instrucción. Ayuda a separar unas instrucciones de otras y facilita la lectura del código."
+    },
+    {
+      "pregunta": "¿Cómo se denominan los errores que permiten que un programa se ejecute sin problemas técnicos, pero provocan que el resultado obtenido sea incorrecto?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Errores sintácticos",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Errores en tiempo de ejecución",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Errores lógicos",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Errores de compilación",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Los errores lógicos se producen cuando las instrucciones están escritas correctamente, pero la lógica utilizada no es adecuada. Por ejemplo, utilizar una suma cuando realmente se necesita una resta."
+    },
+    {
+      "pregunta": "¿Cómo se denominan los errores que aparecen mientras se está ejecutando un programa JavaScript y que pueden interrumpir su funcionamiento?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Errores sintácticos",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Errores en tiempo de ejecución",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Errores lógicos",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Errores de estilo",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Los errores en tiempo de ejecución se producen cuando el programa comienza a ejecutarse, pero encuentra una situación que no puede gestionar correctamente. Por ejemplo, intentar acceder a una propiedad de un valor inexistente (null)."
+    },
+    {
+      "pregunta": "Las funciones nos permiten agrupar líneas de código en tareas con un nombre, para que, posteriormente, podamos hacer referencia a ese nombre para realizar todo lo que se agrupe en dicha tarea. Para usar funciones hay que hacer 2 cosas:",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Declarar la función y ejecutar la función",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Crear la función y borrarla",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Declarar la función y compilarla",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Importar la función y exportarla",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Declarar la función consiste en crearla, asignarle un nombre y escribir las instrucciones que realizará. Ejecutar la función consiste en llamarla por su nombre para que se realicen las instrucciones que contiene."
+    },
+    {
+      "pregunta": "¿Cuántas veces se ejecuta el bloque de este bucle? while (true) { console.log(\"Hola\"); }",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Una vez",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Ninguna vez",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Dos veces",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Infinitas veces",
+          "correcta": true
+        }
+      ],
+      "explicacion": "true mantiene el bucle ejecutándose, porque nunca cambia la condición."
+    },
+    {
+      "pregunta": "¿Cómo se denomina la función asociada a un objeto que permite realizar una operación o ejecutar una acción?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Propiedad",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Evento",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Método",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Variable",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Un método es una función que pertenece a un objeto y permite realizar determinadas operaciones. Por ejemplo, un botón puede tener métodos para modificar su contenido o su comportamiento."
+    },
+    {
+      "pregunta": "¿Para qué se utiliza else if en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Para ejecutar un bloque de código siempre, sin condición",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Para comprobar otra condición cuando la anterior no se cumple.",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Para repetir un bloque de código varias veces",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Para finalizar el programa si la condición falla",
+          "correcta": false
+        }
+      ],
+      "explicacion": "else if permite comprobar una nueva condición cuando la condición anterior ha sido falsa. Así se pueden evaluar varias condiciones."
+    },
+    {
+      "pregunta": "¿Cuántas veces se ejecuta el bloque de este bucle? do { console.log(\"Hola\"); } while (true);",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Infinitas veces",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Una vez",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Ninguna vez",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Dos veces",
+          "correcta": false
+        }
+      ],
+      "explicacion": "do...while repite el bloque mientras la condición sea true."
+    },
+    {
+      "pregunta": "¿Qué es un array en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Una función que devuelve un valor",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Un tipo de error",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Un operador de comparación",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Una estructura que almacena varios valores.",
+          "correcta": true
+        }
+      ],
+      "explicacion": "Un array permite guardar varios elementos, como números, nombres o textos, dentro de una misma variable."
+    },
+    {
+      "pregunta": "Sabiendo que a = 10, b = 5 y c = 2, ¿qué devuelve la expresión (a < b || b > c) ?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "false",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "undefined",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "true",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Error de sintaxis",
+          "correcta": false
+        }
+      ],
+      "explicacion": "(10 < 5 → false) o (5 > 2 → true). (false || true → true). Con el operador || basta con que una de las condiciones se cumpla para que el resultado sea true."
+    },
+    {
+      "pregunta": "¿Qué convención se recomienda utilizar para nombrar clases en JavaScript? Por ejemplo: Usuario, Producto o GestorPedidos.",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "camelCase",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "PascalCase",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "kebab-case",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "MAYUSCULAS_CON_GUIONES",
+          "correcta": false
+        }
+      ],
+      "explicacion": "PascalCase se utiliza para nombrar clases en JavaScript. Cada palabra comienza con mayúscula, incluida la primera."
+    },
+    {
+      "pregunta": "¿Qué función muestra una ventana emergente con un campo donde el usuario puede escribir una respuesta?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "prompt()",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "alert()",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "confirm()",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "console.log()",
+          "correcta": false
+        }
+      ],
+      "explicacion": "prompt() es una función que muestra una ventana emergente para solicitar al usuario que introduzca un dato mediante un cuadro de texto. Devuelve el texto introducido o null si se cancela."
+    },
+    {
+      "pregunta": "¿Qué tipo de selectores permite utilizar JavaScript con los métodos querySelector() y querySelectorAll()?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Solo selectores de etiqueta",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Selectores XPath",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Selectores SQL",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Selectores CSS, como etiquetas, clases e identificadores",
+          "correcta": true
+        }
+      ],
+      "explicacion": "Ambos métodos permiten utilizar selectores CSS. Por ejemplo, p selecciona párrafos, .titulo selecciona elementos con la clase titulo y #menu selecciona el elemento con el id menu."
+    },
+    {
+      "pregunta": "¿Qué estructura garantiza que el bloque de código se ejecute al menos una vez, aunque la condición sea falsa?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "while",
+          "correcta": false
+        },
+        {
+          "id": 2,
           "enunciado": "for",
-          "traduccion": "Bucle for",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "do...while",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "if",
+          "correcta": false
+        }
+      ],
+      "explicacion": "El bucle do...while ejecuta primero el código y después comprueba la condición. Por eso se ejecuta al menos una vez."
+    },
+    {
+      "pregunta": "¿Qué devuelve typeof 25?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "string",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "number",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "boolean",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "object",
+          "correcta": false
+        }
+      ],
+      "explicacion": "25 es un número, por lo que typeof devuelve number. typeof 25 // \"number\"."
+    },
+    {
+      "pregunta": "¿Para qué sirve el atributo type=\"module\" en un elemento <script>?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Para indicar que el código JavaScript debe ejecutarse como un módulo, permitiendo utilizar import y export",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Para evitar que el script se ejecute",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Para indicar que el script contiene código CSS",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Para ejecutar el script en un servidor",
+          "correcta": false
+        }
+      ],
+      "explicacion": "type=\"module\" permite organizar el código JavaScript en módulos y utilizar import y export para compartir funciones y datos entre archivos. Además, los módulos se ejecutan de forma diferida por defecto."
+    },
+    {
+      "pregunta": "¿Qué devuelve typeof false?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "string",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "number",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "object",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "boolean",
+          "correcta": true
+        }
+      ],
+      "explicacion": "false es un valor lógico o booleano. Los valores true y false pertenecen a este tipo. typeof false // \"boolean\"."
+    },
+    {
+      "pregunta": "¿Qué propiedad permite conocer cuántos elementos tiene un array llamado numeros?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "numeros.size",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "numeros.count",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "numeros.length",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "numeros.index",
+          "correcta": false
+        }
+      ],
+      "explicacion": "La propiedad length indica el número de elementos que contiene un array."
+    },
+    {
+      "pregunta": "¿Qué operador se utiliza para asignar un valor a una variable?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "==",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "=",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "===",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "+=",
+          "correcta": false
+        }
+      ],
+      "explicacion": "El operador = asigna el valor de la derecha a la variable de la izquierda."
+    },
+    {
+      "pregunta": "¿Qué estructura se utiliza habitualmente cuando conocemos el número de veces que queremos repetir un bloque de código?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "for",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "while",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "do...while",
           "correcta": false
         },
         {
           "id": 4,
           "enunciado": "if",
-          "traduccion": "Condicional if",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "El bucle for se utiliza habitualmente cuando conocemos de antemano el número de repeticiones que queremos realizar."
     },
     {
-      "pregunta": "¿Qué operador se utiliza para asignar un valor a una variable?",
-      "traduccion": "¿Qué operador se utiliza para asignar un valor a una variable?",
+      "pregunta": "¿Cómo se denomina el elemento que representa una entidad dentro de un programa y que puede contener propiedades y comportamientos?",
       "opciones": [
         {
           "id": 1,
-          "enunciado": "==",
-          "traduccion": "Comparador de igualdad no estricta",
+          "enunciado": "Variable",
           "correcta": false
         },
         {
           "id": 2,
+          "enunciado": "Función",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Evento",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Objeto",
+          "correcta": true
+        }
+      ],
+      "explicacion": "Un objeto es una estructura que agrupa datos (propiedades) y funcionalidades (métodos). Por ejemplo, en una página web, un botón puede considerarse un objeto con propiedades como su color y tamaño."
+    },
+    {
+      "pregunta": "¿Qué convención se recomienda utilizar para nombrar variables y funciones en JavaScript? Por ejemplo: nombreUsuario o calcularTotal()",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "PascalCase",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "kebab-case",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "camelCase",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "MAYUSCULAS_CON_GUIONES",
+          "correcta": false
+        }
+      ],
+      "explicacion": "camelCase es la convención recomendada para nombrar variables y funciones en JavaScript. La primera palabra comienza con minúscula y las siguientes empiezan con mayúscula, sin espacios ni guiones."
+    },
+    {
+      "pregunta": "¿Qué devuelve typeof { nombre: \"Ana\" }?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "string",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "object",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "array",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "number",
+          "correcta": false
+        }
+      ],
+      "explicacion": "{ nombre: \"Ana\" } es un objeto que contiene una propiedad llamada nombre y su valor es \"Ana\". Por eso, typeof devuelve object."
+    },
+    {
+      "pregunta": "Sabiendo que a = 10, b = 5 y c = 2, ¿qué devuelve la expresión (a > b && b > c || a < c)?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "true",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "false",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "undefined",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Error de sintaxis",
+          "correcta": false
+        }
+      ],
+      "explicacion": "(10 > 5 → true) y (5 > 2 → true) o (10 < 2 → false). (true && true || false → true). Primero se evalúa el operador && y después el operador ||. Como la primera parte es verdadera, el resultado final es true."
+    },
+    {
+      "pregunta": "¿Qué función muestra un mensaje informativo al usuario mediante una ventana emergente?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "prompt()",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "confirm()",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "console.log()",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "alert()",
+          "correcta": true
+        }
+      ],
+      "explicacion": "alert() es una función que muestra un mensaje informativo en una ventana emergente del navegador. El usuario debe pulsar el botón de aceptar para cerrarla."
+    },
+    {
+      "pregunta": "¿Qué devuelve typeof \"hola\"?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "number",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "boolean",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "string",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "text",
+          "correcta": false
+        }
+      ],
+      "explicacion": "typeof \"hola\" // \"string\". \"hola\" es un texto o cadena alfanumérica. Además está escrito entre comillas."
+    },
+    {
+      "pregunta": "¿Cómo se denominan los errores que se producen cuando el código JavaScript no respeta las reglas de escritura del lenguaje?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Errores lógicos",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Errores sintácticos",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Errores en tiempo de ejecución",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Errores de red",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Los errores sintácticos aparecen cuando el código está mal escrito, por ejemplo, por olvidar un paréntesis, una llave o utilizar incorrectamente una instrucción."
+    },
+    {
+      "pregunta": "¿Para qué se utiliza la estructura if en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Para ejecutar el código entre las llaves ({}) si la condición es verdadera",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Para repetir el código mientras la condición sea verdadera",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Para ejecutar el código entre las llaves ({}) si la condición es falsa",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Para declarar una variable",
+          "correcta": false
+        }
+      ],
+      "explicacion": "La estructura if permite ejecutar un bloque de código cuando se cumple una condición."
+    },
+    {
+      "pregunta": "¿Qué operador permite multiplicar una variable por un valor y guardar el resultado en ella?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "+=",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "-=",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "/=",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "*=",
+          "correcta": true
+        }
+      ],
+      "explicacion": "El operador *= multiplica el valor actual de la variable por el número indicado y guarda el resultado."
+    },
+    {
+      "pregunta": "¿Para qué sirve la instrucción default dentro de una estructura switch?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Para terminar la estructura switch",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Para ejecutar siempre el primer case",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Para ejecutar un bloque de código cuando ningún case coincide con el valor",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Para declarar una variable dentro del switch",
+          "correcta": false
+        }
+      ],
+      "explicacion": "La instrucción default se ejecuta cuando ninguno de los valores de los bloques case coincide con el valor de la expresión del switch. Es opcional."
+    },
+    {
+      "pregunta": "¿Cómo se denomina el suceso que se produce cuando el usuario interactúa con una página web y que puede provocar la ejecución de una acción?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Método",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Evento",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Algoritmo",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Script",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Un evento es una acción o suceso que puede detectar el programa, como hacer clic en un botón, mover el ratón o pulsar una tecla. Cuando ocurre, puede desencadenar la ejecución de un script o de una función."
+    },
+    {
+      "pregunta": "Un algoritmo es ...",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Un conjunto de pasos conocidos, en un determinado orden, para conseguir realizar una tarea satisfactoriamente y lograr un objetivo",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Un lenguaje de programación",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Un programa ya compilado y listo para ejecutar",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Un tipo de variable que almacena números",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Un algoritmo es un conjunto de pasos u órdenes organizadas que se siguen para resolver un problema o realizar una tarea."
+    },
+    {
+      "pregunta": "¿Para qué sirve el atributo defer en un elemento <script>?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Para ejecutar el script antes de descargar el HTML",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Para impedir que el script se ejecute nunca",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Para ejecutar el script en un servidor",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Para descargar el archivo JavaScript pero aplazar su ejecución hasta que el navegador haya terminado de analizar el documento HTML",
+          "correcta": true
+        }
+      ],
+      "explicacion": "defer significa aplazar (diferir). El atributo defer permite descargar el archivo JavaScript mientras el navegador procesa el HTML, pero aplaza su ejecución hasta que termina de analizar el documento."
+    },
+    {
+      "pregunta": "¿Cómo se denomina el proceso de diseñar y desarrollar los pasos necesarios para resolver un problema mediante un algoritmo?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Iteración",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Ejecución",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Elaboración",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Declaración",
+          "correcta": false
+        }
+      ],
+      "explicacion": "La elaboración consiste en preparar y organizar las instrucciones que permitirán resolver un problema o realizar una tarea."
+    },
+    {
+      "pregunta": "¿Qué operador comprueba si dos valores son iguales, sin tener en cuenta si son del mismo tipo?",
+      "opciones": [
+        {
+          "id": 1,
           "enunciado": "===",
-          "traduccion": "Comparador de igualdad estricta",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "==",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "!=",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "!==",
+          "correcta": false
+        }
+      ],
+      "explicacion": "== compara dos valores y permite la conversión de tipos antes de realizar la comparación. 5 == \"5\" // true."
+    },
+    {
+      "pregunta": "¿Qué tipos de errores existen en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Errores sintácticos, errores en tiempo de ejecución y errores lógicos.",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Errores de hardware, de red y de software",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Errores de compilación, de enlace y de ejecución",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Errores graves, leves e ignorados",
+          "correcta": false
+        }
+      ],
+      "explicacion": "En JavaScript existen tres tipos principales de errores. Sintáctico: código mal escrito. Ejecución: problema al ejecutar. Lógico: el programa funciona, pero hace algo distinto de lo que debería."
+    },
+    {
+      "pregunta": "¿Cómo se denomina la operación mediante la cual se cambia el valor que contiene una variable durante la ejecución de un programa?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Declaración",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Iteración",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Elaboración",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Modificación",
+          "correcta": true
+        }
+      ],
+      "explicacion": "La modificación consiste en asignar un nuevo valor a una variable, sustituyendo el que tenía anteriormente."
+    },
+    {
+      "pregunta": "¿Qué estructura permite ejecutar un bloque de código únicamente cuando se cumple una condición, sin repetirlo automáticamente?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "while",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "for",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "if",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "do...while",
+          "correcta": false
+        }
+      ],
+      "explicacion": "La estructura if permite ejecutar un bloque de código cuando se cumple una condición. A diferencia de los bucles, no repite las instrucciones automáticamente."
+    },
+    {
+      "pregunta": "¿Qué son las variables?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Instrucciones que se repiten un número determinado de veces",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Es el nombre genérico que se le da a pequeños espacios de memoria donde guardas una información determinada, de forma muy similar a las incógnitas en matemáticas",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Errores que se producen al ejecutar un programa",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Funciones asociadas a un objeto",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Las variables son espacios donde se guarda información o datos que pueden cambiar durante la ejecución de un programa."
+    },
+    {
+      "pregunta": "¿Qué operador comprueba si dos valores son iguales y también tienen el mismo tipo de dato?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "===",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "==",
           "correcta": false
         },
         {
           "id": 3,
           "enunciado": "=",
-          "traduccion": "Operador de asignación",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "!=",
+          "correcta": false
+        }
+      ],
+      "explicacion": "=== compara tanto el valor como el tipo de dato. No realiza conversiones de tipo. 5 === \"5\" // false. 5 === 5 // true."
+    },
+    {
+      "pregunta": "Para relacionar un documento JavaScript desde una página web se utiliza la etiqueta",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "<link src=\"archivo.js\">",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "<js href=\"archivo.js\"></js>",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "<javascript src=\"archivo.js\"></javascript>",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "<script src=\"archivo.js\"></script>",
+          "correcta": true
+        }
+      ],
+      "explicacion": "La etiqueta <script> permite incorporar código JavaScript en una página web. El atributo src indica la ruta o el nombre del archivo externo que contiene el código JavaScript."
+    },
+    {
+      "pregunta": "¿Qué función muestra una ventana con 2 opciones, aceptar o cancelar y devuelve true o false?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "alert()",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "prompt()",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "confirm()",
           "correcta": true
         },
         {
           "id": 4,
-          "enunciado": "=>",
-          "traduccion": "Operador de función flecha",
+          "enunciado": "console.log()",
           "correcta": false
         }
-      ]
+      ],
+      "explicacion": "confirm() es una función que muestra una ventana emergente para que el usuario confirme o cancele una acción. Devuelve un valor booleano: true si acepta y false si cancela."
+    },
+    {
+      "pregunta": "¿Cuál es la principal diferencia entre querySelector() y querySelectorAll() en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "querySelector() selecciona todos los elementos y querySelectorAll() solo el último",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "querySelector() selecciona el primer elemento coincidente y querySelectorAll() selecciona todos los elementos coincidentes",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "querySelector() solo admite etiquetas y querySelectorAll() solo clases",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "No hay diferencia, ambos devuelven lo mismo",
+          "correcta": false
+        }
+      ],
+      "explicacion": "querySelector() devuelve el primer elemento que coincide con el selector CSS, mientras que querySelectorAll() devuelve una lista con todos los elementos que coinciden."
+    },
+    {
+      "pregunta": "¿Qué operador permite sumar un valor a una variable y guardar el resultado en esa misma variable?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "+=",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "-=",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "*=",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "=",
+          "correcta": false
+        }
+      ],
+      "explicacion": "El operador += suma el valor indicado al valor actual de la variable y guarda el resultado."
+    },
+    {
+      "pregunta": "¿Qué índice tiene el primer elemento de un array en JavaScript?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "1",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "-1",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "2",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "0",
+          "correcta": true
+        }
+      ],
+      "explicacion": "En JavaScript, los índices de los arrays empiezan en cero. Por eso, el primer elemento está en la posición 0, el segundo en la posición 1 y así sucesivamente."
+    },
+    {
+      "pregunta": "Si tenemos let frutas = [\"manzana\", \"pera\", \"uva\"], ¿qué devuelve frutas[1]?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "manzana",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "uva",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "pera",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "undefined",
+          "correcta": false
+        }
+      ],
+      "explicacion": "El primer elemento, manzana, está en la posición 0. El segundo elemento, pera, está en la posición 1. Por eso, frutas[1] devuelve \"pera\"."
+    },
+    {
+      "pregunta": "¿Dónde podemos colocar un elemento <script> para que el código JavaScript se ejecute después del contenido HTML?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Dentro del elemento <title>",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Al final del elemento <body>",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Al principio del elemento <head>, sin atributos adicionales",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Dentro de una etiqueta <style>",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Al situar el script al final del <body>, el navegador ya habrá procesado previamente gran parte del contenido HTML."
+    },
+    {
+      "pregunta": "En JavaScript existen dos tipos de comentarios",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Comentarios de una línea que comienzan por // y comentarios de varias líneas que comienzan por /* y se cierran con */.",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Comentarios de una línea con # y de varias líneas entre ''' y '''",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Comentarios que comienzan con <!-- y terminan con -->",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Comentarios de una línea con -- y de varias líneas entre {{ y }}",
+          "correcta": false
+        }
+      ],
+      "explicacion": "JavaScript permite utilizar dos tipos principales de comentarios: 1. De una línea: comienzan con // y permiten escribir aclaraciones breves en el código. 2. De varias líneas: comienzan con /* y terminan con */. Permiten escribir explicaciones que ocupan varias líneas."
+    },
+    {
+      "pregunta": "¿Cuántas veces se ejecuta el bloque de este bucle? while (false) { console.log(\"Hola\"); }",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Una vez",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Infinitas veces",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Dos veces",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Ninguna vez",
+          "correcta": true
+        }
+      ],
+      "explicacion": "while comprueba la condición antes de ejecutar el bloque."
+    },
+    {
+      "pregunta": "¿Cómo se denomina el conjunto de instrucciones escritas en un lenguaje de programación que permite añadir funcionalidades o automatizar tareas en una página web?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Evento",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Método",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Script",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Objeto",
+          "correcta": false
+        }
+      ],
+      "explicacion": "Un script es un código que permite ejecutar acciones de forma automática o responder a determinadas situaciones. Por ejemplo, JavaScript puede utilizarse para mostrar un mensaje al pulsar un botón."
+    },
+    {
+      "pregunta": "¿Qué operador comprueba si dos valores son diferentes, teniendo en cuenta también el tipo de dato?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "!=",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "!==",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "===",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "==",
+          "correcta": false
+        }
+      ],
+      "explicacion": "El operador !== comprueba si dos valores son diferentes o si tienen distinto tipo de dato. No realiza conversiones de tipo."
+    },
+    {
+      "pregunta": "Sabiendo que a = 10, b = 5 y c = 2, ¿qué devuelve la expresión (a > b && b > c)?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "true",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "false",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "undefined",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Error de sintaxis",
+          "correcta": false
+        }
+      ],
+      "explicacion": "(10 > 5 → true) y (5 > 2 → true). (true && true) → true. Con && las dos condiciones deben cumplirse."
+    },
+    {
+      "pregunta": "¿Qué convención se recomienda habitualmente para nombres de archivos y clases CSS? Por ejemplo: menu-principal.css o boton-primario",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "camelCase",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "PascalCase",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "MAYUSCULAS_CON_GUIONES",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "kebab-case",
+          "correcta": true
+        }
+      ],
+      "explicacion": "kebab-case se utiliza habitualmente para nombrar archivos y clases CSS. Todas las palabras se escriben en minúsculas y se separan mediante guiones normales."
     }
   ]
 }
