@@ -23,9 +23,14 @@
                 </div>
             </div>
 
-            <div class="header-info">
-                <span class="status-dot"></span>
-                Sistema de evaluación
+            <div class="header-actions">
+                <span class="header-info" title="Identificador único de este navegador">
+                    <span class="status-dot"></span>
+                    ID: <strong id="headerUserId">—</strong>
+                    · <span id="headerPeers">0 nodos</span>
+                </span>
+                <button type="button" class="header-action header-action-primary" id="rankingButton"
+                    aria-controls="rankingPanel" aria-expanded="false">🏆 Ranking</button>
             </div>
         </div>
     </header>
@@ -57,12 +62,19 @@
                     <p id="examDescription"></p>
                 </div>
 
-                <div class="question-counter">
-                    <span>Pregunta</span>
-                    <strong>
-                        <span id="currentQuestion">1</span>
-                        <small>/ <span id="totalQuestions">0</span></small>
-                    </strong>
+                <div class="exam-meta">
+                    <div class="exam-timer" role="timer" aria-label="Tiempo transcurrido">
+                        <span id="timerLabel">Tiempo</span>
+                        <strong id="examTimer">00:00</strong>
+                    </div>
+
+                    <div class="question-counter">
+                        <span>Pregunta</span>
+                        <strong>
+                            <span id="currentQuestion">1</span>
+                            <small>/ <span id="totalQuestions">0</span></small>
+                        </strong>
+                    </div>
                 </div>
             </div>
 
@@ -152,12 +164,21 @@
                     <span>Sin responder</span>
                 </div>
 
+                <div>
+                    <strong id="examDuration">00:00</strong>
+                    <span>Duración</span>
+                </div>
+
             </div>
 
             <p id="resultMessage"></p>
 
+            <p class="ranking-status" id="rankingStatus" aria-live="polite"></p>
+
             <div class="result-actions">
                 <button type="button" class="btn btn-secondary" data-choose-exam>Elegir otro examen</button>
+
+                <button type="button" class="btn btn-secondary" data-open-ranking>Ver ranking</button>
 
                 <button type="button" class="btn btn-secondary" id="reviewButton">
                     Revisar respuestas
@@ -171,6 +192,96 @@
 
         </section>
 
+        <!-- RANKING -->
+        <section class="ranking-panel" id="rankingPanel" hidden aria-labelledby="rankingHeading">
+            <div class="ranking-header">
+                <div>
+                    <span class="eyebrow">CLASIFICACIÓN · TOP 100</span>
+                    <h2 id="rankingHeading" tabindex="-1">Ranking de usuarios</h2>
+                    <p>Mejor resultado de cada usuario en cada test, compartido entre los nodos conectados.</p>
+                </div>
+
+                <div class="ranking-controls">
+                    <div class="selector-control">
+                        <label for="rankingFilter">Filtrar por test</label>
+                        <select id="rankingFilter">
+                            <option value="">Todos los tests</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn btn-primary" id="rankingClose">← Volver</button>
+                </div>
+            </div>
+
+            <!-- RED P2P -->
+            <details class="p2p-panel" id="p2pPanel" open>
+                <summary>
+                    <span class="p2p-title">Red peer to peer</span>
+                    <span class="p2p-badge" id="p2pStatus">Sin conexiones</span>
+                </summary>
+
+                <p class="p2p-help">
+                    Un equipo crea la sala y hace de nodo central. Los demás se unen con su ID de 8 caracteres.
+                    Los resultados viajan directamente entre navegadores de la misma red local (WebRTC). Solo el
+                    emparejamiento inicial usa un servicio público por Internet.
+                </p>
+
+                <!-- Sala activa -->
+                <div class="p2p-session" id="p2pSession" hidden>
+                    <div>
+                        <span class="p2p-session-role" id="p2pRole">Anfitrión de la sala</span>
+                        <strong class="p2p-session-id" id="p2pSessionId">--------</strong>
+                    </div>
+                    <div class="p2p-session-actions">
+                        <button type="button" class="btn btn-secondary" id="p2pCopy">Copiar ID</button>
+                        <button type="button" class="btn btn-secondary" id="p2pLeave">Salir</button>
+                    </div>
+                </div>
+
+                <ul class="p2p-peers" id="p2pPeers" aria-label="Nodos conectados"></ul>
+
+                <!-- Sin sala -->
+                <div class="p2p-grid" id="p2pSetup">
+                    <div class="p2p-step">
+                        <h3>Crear una sala</h3>
+                        <p>Tu equipo será el anfitrión. Comparte el ID con los demás y mantén esta página abierta.</p>
+                        <button type="button" class="btn btn-primary" id="p2pHost">Generar ID</button>
+                    </div>
+
+                    <form class="p2p-step" id="p2pJoinForm">
+                        <h3>Unirse a una sala</h3>
+                        <label for="p2pJoinInput">ID de sesión</label>
+                        <input type="text" id="p2pJoinInput" class="p2p-id-input" maxlength="8" placeholder="ABCD2345"
+                            autocomplete="off" autocapitalize="characters" spellcheck="false" required
+                            pattern="[A-Za-z0-9]{8}" title="8 letras o números">
+                        <button type="submit" class="btn btn-primary" id="p2pJoin">Unirse</button>
+                    </form>
+                </div>
+
+                <p class="p2p-message" id="p2pMessage" role="status"></p>
+            </details>
+
+            <div class="ranking-table-wrap">
+                <table class="ranking-table">
+                    <caption class="visually-hidden">Ranking de los 100 mejores resultados</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Pos.</th>
+                            <th scope="col">ID de usuario</th>
+                            <th scope="col">Test</th>
+                            <th scope="col">Aciertos</th>
+                            <th scope="col">Fallos</th>
+                            <th scope="col">Puntuación</th>
+                            <th scope="col">Tiempo</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rankingBody"></tbody>
+                </table>
+            </div>
+
+            <p class="ranking-empty" id="rankingEmpty" hidden>Todavía no hay resultados en el ranking.</p>
+            <p class="ranking-note" id="rankingNote"></p>
+        </section>
+
         <!-- CARGA -->
         <div class="loading-message" id="loadingMessage" hidden>
             Cargando examen...
@@ -180,6 +291,10 @@
         <div class="error-message" id="errorMessage" role="alert" hidden>
         </div>
         <script src="./assets/js/catalog.js"></script>
+        <script src="./assets/js/mqtt.js"></script>
+        <script src="./assets/js/p2p.js"></script>
+        <script src="./assets/js/ranking.js"></script>
+        <script src="./assets/js/p2p-ui.js"></script>
         <script src="./assets/js/app.js"></script>
     </main>
 

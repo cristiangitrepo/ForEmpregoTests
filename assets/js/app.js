@@ -32,15 +32,38 @@ document.addEventListener('DOMContentLoaded', () => {
     const reviewButton = document.getElementById('reviewButton');
     const restartButton = document.getElementById('restartButton');
 
+    const examTimerEl = document.getElementById('examTimer');
+    const timerLabelEl = document.getElementById('timerLabel');
+    const examDurationEl = document.getElementById('examDuration');
+    const rankingStatusEl = document.getElementById('rankingStatus');
+
+    const examSelector = document.querySelector('.exam-selector');
+    const rankingPanel = document.getElementById('rankingPanel');
+    const rankingButton = document.getElementById('rankingButton');
+    const rankingFilter = document.getElementById('rankingFilter');
+    const rankingBody = document.getElementById('rankingBody');
+    const rankingEmpty = document.getElementById('rankingEmpty');
+    const rankingNote = document.getElementById('rankingNote');
+
     // Estado de la aplicación
     let currentExamData = null;
-    let originalExamData = null;
+    let currentExamFile = '';
     let currentQuestionIndex = 0;
     let userAnswers = {}; // Almacena la opción seleccionada por índice de pregunta: { 0: optionId, 1: optionId, ... }
     let isReviewMode = false;
+    let timerStart = 0;
+    let timerInterval = null;
+    let finalDurationMs = 0;
+    let examFinished = false;
+    let panelsBeforeRanking = [];
     const exams = new Map();
+    Ranking.init(exams); // el mapa se rellena al cargar el catálogo
+    const userId = Ranking.getUserId();
+    document.getElementById('headerUserId').textContent = userId;
+
     document.getElementById('backToResults').addEventListener('click', evaluateExam);
     document.querySelectorAll('[data-choose-exam]').forEach(button => button.addEventListener('click', () => {
+        stopTimer();
         examPanel.hidden = resultPanel.hidden = true;
         document.querySelector('.exam-selector').hidden = false;
         testSelector.value = '';
@@ -76,6 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
             option.value = file;
             option.textContent = exam.titulo;
             testSelector.appendChild(option);
+            rankingFilter.appendChild(option.cloneNode(true));
         });
     }
 
@@ -92,8 +116,8 @@ document.addEventListener('DOMContentLoaded', () => {
         hideError();
         try {
             currentExamData = exams.get(fileName);
-            originalExamData = currentExamData;
             if (!currentExamData) throw new Error('Examen no disponible.');
+            currentExamFile = fileName;
             initExam();
         } catch (error) {
             showError('Error al cargar el contenido del test: ' + error.message);
@@ -101,22 +125,6 @@ document.addEventListener('DOMContentLoaded', () => {
             showLoading(false);
         }
     }
-
-    // Mezcla aleatoriamente los elementos de un array (Fisher-Yates)
-    function shuffleArray(array) {
-        const shuffled = array.slice();
-
-        for (let i = shuffled.length - 1; i > 0; i--)
-        {
-            const j = Math.floor(Math.random() * (i + 1));
-            [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-        }
-
-        return shuffled;
-    }
-
-
-
 
     function initExam() {
         currentQuestionIndex = 0;
@@ -127,22 +135,37 @@ document.addEventListener('DOMContentLoaded', () => {
         examDescription.textContent = currentExamData.descripcion || '';
         totalQuestionsEl.textContent = currentExamData.preguntas.length;
 
-        // Función auxiliar para barajar sin mutar el array original (inmutable)
-        const shuffleArray = (array) => [...array].sort(() => Math.random() - 0.5);
-
-        // Aleatorizar preguntas y opciones de forma segura
-        currentExamData.preguntas = shuffleArray(currentExamData.preguntas).map(question => ({
-            ...question,
-            opciones: shuffleArray(question.opciones)
-        }));
-
         document.querySelector('.exam-selector').hidden = true;
         resultPanel.hidden = true;
         examPanel.hidden = false;
         finishButton.hidden = true;
         nextButton.hidden = false;
 
+        examFinished = false;
+        rankingStatusEl.textContent = '';
+        startTimer();
         renderQuestion();
+    }
+
+    // Cronómetro del examen: se calcula con la hora real para no perder
+    // precisión aunque el navegador ralentice los intervalos en segundo plano.
+    function startTimer() {
+        stopTimer();
+        timerStart = Date.now();
+        finalDurationMs = 0;
+        timerLabelEl.textContent = 'Tiempo';
+        examTimerEl.textContent = Ranking.formatDuration(0);
+        timerInterval = setInterval(() => {
+            examTimerEl.textContent = Ranking.formatDuration(Date.now() - timerStart);
+        }, 1000);
+    }
+
+    function stopTimer() {
+        if (timerInterval === null) return finalDurationMs;
+        clearInterval(timerInterval);
+        timerInterval = null;
+        finalDurationMs = Date.now() - timerStart;
+        return finalDurationMs;
     }
 
     function renderQuestion() {
@@ -269,9 +292,37 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Finalizar examen y corregir
-    finishButton.addEventListener('click', () => {
-        evaluateExam();
-    });
+    finishButton.addEventListener('click', finishExam);
+
+    function finishExam() {
+        if (examFinished) return evaluateExam();
+        examFinished = true;
+        const durationMs = stopTimer();
+        const result = evaluateExam();
+        submitResult({ ...result, durationMs });
+    }
+
+    function submitResult(result) {
+        try {
+            const response = Ranking.submit({
+                test: currentExamFile,
+                answers: { ...userAnswers },
+                durationMs: result.durationMs
+            });
+            const position = response.position
+                ? `Posición ${response.position} de ${Ranking.SIZE} en el ranking.`
+                : `Fuera de las ${Ranking.SIZE} primeras posiciones del ranking.`;
+            const sharing = !response.improved ? ''
+                : response.peers
+                    ? ` Resultado enviado a ${response.peers} ${response.peers === 1 ? 'nodo conectado' : 'nodos conectados'}.`
+                    : ' Se compartirá con la red cuando te conectes a otro nodo.';
+            rankingStatusEl.textContent = (response.improved
+                ? position
+                : `No has mejorado tu mejor resultado en este test. ${position}`) + sharing;
+        } catch (error) {
+            rankingStatusEl.textContent = 'No se pudo guardar el resultado en el ranking: ' + error.message;
+        }
+    }
 
     function evaluateExam() {
         let correctCount = 0;
@@ -300,6 +351,7 @@ document.addEventListener('DOMContentLoaded', () => {
         correctAnswersEl.textContent = correctCount;
         incorrectAnswersEl.textContent = incorrectCount;
         unansweredAnswersEl.textContent = unansweredCount;
+        examDurationEl.textContent = Ranking.formatDuration(finalDurationMs);
 
         if (score >= 50) {
             resultMessage.textContent = '¡Excelente trabajo! Has superado el examen con éxito.';
@@ -310,11 +362,21 @@ document.addEventListener('DOMContentLoaded', () => {
         examPanel.hidden = true;
         resultPanel.hidden = false;
         document.getElementById('resultHeading').focus();
+
+        return {
+            total,
+            correct: correctCount,
+            incorrect: incorrectCount,
+            unanswered: unansweredCount,
+            score
+        };
     }
 
     // Botón de revisar respuestas
     reviewButton.addEventListener('click', () => {
         isReviewMode = true;
+        timerLabelEl.textContent = 'Duración';
+        examTimerEl.textContent = Ranking.formatDuration(finalDurationMs);
         currentQuestionIndex = 0;
         resultPanel.hidden = true;
         examPanel.hidden = false;
@@ -327,6 +389,66 @@ document.addEventListener('DOMContentLoaded', () => {
     restartButton.addEventListener('click', () => {
         initExam();
     });
+
+    // ===== Vista de ranking =====
+    rankingButton.addEventListener('click', () => (rankingPanel.hidden ? openRanking() : closeRanking()));
+    document.querySelectorAll('[data-open-ranking]').forEach(button => button.addEventListener('click', () => {
+        rankingFilter.value = currentExamFile;
+        openRanking();
+    }));
+    document.getElementById('rankingClose').addEventListener('click', closeRanking);
+    rankingFilter.addEventListener('change', loadRanking);
+    // Los resultados que llegan de otros nodos refrescan la tabla al momento
+    Ranking.onChange(() => {
+        if (!rankingPanel.hidden) loadRanking();
+    });
+
+    function openRanking() {
+        // Se recuerdan los paneles visibles para volver al mismo punto (el cronómetro sigue corriendo)
+        panelsBeforeRanking = [examSelector, examPanel, resultPanel].filter(panel => !panel.hidden);
+        panelsBeforeRanking.forEach(panel => { panel.hidden = true; });
+        rankingPanel.hidden = false;
+        rankingButton.setAttribute('aria-expanded', 'true');
+        document.getElementById('rankingHeading').focus();
+        loadRanking();
+    }
+
+    function closeRanking() {
+        rankingPanel.hidden = true;
+        rankingButton.setAttribute('aria-expanded', 'false');
+        (panelsBeforeRanking.length ? panelsBeforeRanking : [examSelector]).forEach(panel => { panel.hidden = false; });
+        rankingButton.focus();
+    }
+
+    function loadRanking() {
+        renderRanking(Ranking.list(rankingFilter.value));
+        rankingNote.textContent = `Actualizado a las ${new Date().toLocaleTimeString()}. Tu ID es ${userId}.`;
+    }
+
+    function renderRanking(entries) {
+        rankingBody.replaceChildren(...entries.map(entry => {
+            const row = document.createElement('tr');
+            if (entry.userId === userId) row.className = 'is-current-user';
+            const medal = ['🥇', '🥈', '🥉'][entry.position - 1];
+            const cells = [
+                medal ? `${medal} ${entry.position}` : entry.position,
+                entry.userId + (entry.userId === userId ? ' (tú)' : ''),
+                entry.testTitle || exams.get(entry.test)?.titulo || entry.test,
+                entry.correct,
+                entry.incorrect,
+                `${entry.score}%`,
+                Ranking.formatDuration(entry.durationMs)
+            ];
+            cells.forEach((value, index) => {
+                const cell = document.createElement(index === 0 ? 'th' : 'td');
+                if (index === 0) cell.scope = 'row';
+                cell.textContent = value;
+                row.appendChild(cell);
+            });
+            return row;
+        }));
+        rankingEmpty.hidden = entries.length > 0;
+    }
 
     // Funciones auxiliares de UI
     function showLoading(show) {

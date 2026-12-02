@@ -170,6 +170,18 @@ select {
     right: -25px;
 }
 
+.question-counter::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #20b486;
+    border-radius: 50%;
+    top: 12px;
+    right: 13px;
+    box-shadow: 0 0 10px rgba(32, 180, 134, .4);
+}
+
 .question-counter>span {
     display: block;
     position: relative;
@@ -517,7 +529,7 @@ select {
         0 6px 18px rgba(75, 90, 140, .10),
         0 0 0 3px color-mix(in srgb, var(--option-color) 13%, transparent);
 
-    /* animation: selectedPop .35s ease; */
+    animation: selectedPop .35s ease;
 }
 
 .option-card:not(.correct-option):not(.incorrect-option):has(input:checked)::before {
@@ -811,7 +823,7 @@ select {
 
 .result-stats {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 15px;
     max-width: 550px;
     margin: 0 auto 25px;
@@ -944,4 +956,377 @@ select {
 
 [hidden] {
     display: none !important;
+}
+
+/* ==========================================
+   CRONÓMETRO DEL EXAMEN
+========================================== */
+
+.exam-meta {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.exam-timer {
+    min-width: 105px;
+    padding: 15px 18px;
+    text-align: center;
+    border-radius: 14px;
+    background: #f0f2ff;
+    border: 1px solid #dfe3ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.exam-timer span {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+.exam-timer strong {
+    font-size: 24px;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+}
+
+.ranking-status {
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+/* ==========================================
+   RANKING
+========================================== */
+
+.ranking-panel {
+    background: var(--surface);
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: var(--shadow);
+}
+
+.ranking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.ranking-header h2 {
+    font-size: 24px;
+    margin: 9px 0;
+}
+
+.ranking-header p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.ranking-controls {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.ranking-controls .selector-control {
+    min-width: 220px;
+}
+
+.ranking-table-wrap {
+    overflow: auto;
+    max-height: 65vh;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.ranking-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+.ranking-table th,
+.ranking-table td {
+    padding: 12px 14px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.ranking-table thead th {
+    position: sticky;
+    top: 0;
+    background: #f7f8fc;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.ranking-table tbody tr {
+    border-top: 1px solid var(--border);
+}
+
+.ranking-table tbody th {
+    font-weight: 800;
+}
+
+.ranking-table td:nth-child(3) {
+    white-space: normal;
+    min-width: 200px;
+}
+
+.ranking-table td:nth-child(n+4),
+.ranking-table thead th:nth-child(n+4) {
+    text-align: right;
+}
+
+.ranking-table td:nth-child(4) { color: #159b76; font-weight: 700; }
+.ranking-table td:nth-child(5) { color: #bc3c4c; font-weight: 700; }
+.ranking-table td:nth-child(6) { color: var(--primary); font-weight: 800; }
+
+.ranking-table tr.is-current-user {
+    background: #eef0ff;
+}
+
+.ranking-empty,
+.ranking-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+/* ==========================================
+   RED P2P
+========================================== */
+
+.p2p-panel {
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fafbff;
+}
+
+.p2p-panel summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.p2p-panel summary:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+    border-radius: 12px;
+}
+
+.p2p-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #f0f1f6;
+    color: var(--muted);
+}
+
+.p2p-badge.is-online {
+    background: #e3f7f0;
+    color: #159b76;
+}
+
+.p2p-help {
+    padding: 0 20px;
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.p2p-peers {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 20px 0;
+}
+
+.p2p-peers:empty {
+    display: none;
+}
+
+.p2p-peers li {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 7px;
+    background: #e3f7f0;
+    color: #159b76;
+}
+
+.p2p-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 16px 20px;
+}
+
+.p2p-step {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.p2p-step h3 {
+    font-size: 14px;
+}
+
+.p2p-step label {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.p2p-step p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+    flex: 1;
+}
+
+.p2p-id-input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font: 700 20px/1 Consolas, "Courier New", monospace;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--text);
+}
+
+.p2p-id-input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.p2p-id-input::placeholder {
+    color: #c9cddb;
+}
+
+.p2p-session {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 16px 20px 0;
+    padding: 16px 20px;
+    border-radius: 10px;
+    background: var(--surface);
+    border: 1px solid #dfe3ff;
+}
+
+.p2p-session-role {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 4px;
+}
+
+.p2p-session-id {
+    font: 800 30px/1 Consolas, "Courier New", monospace;
+    letter-spacing: 6px;
+    color: var(--primary);
+}
+
+.p2p-session-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.p2p-panel > .p2p-message {
+    padding-top: 12px;
+}
+
+.p2p-message {
+    padding: 0 20px 16px;
+    font-size: 13px;
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+.p2p-message:empty {
+    display: none;
+}
+
+.p2p-message.is-error {
+    color: #bc3c4c;
+}
+
+.status-dot.is-offline {
+    background: var(--muted);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+@media (max-width: 650px) {
+    .exam-header {
+        flex-wrap: wrap;
+    }
+
+    .exam-timer {
+        min-width: 80px;
+        padding: 10px;
+    }
+
+    .exam-timer strong {
+        font-size: 20px;
+    }
+
+    .result-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ranking-panel {
+        padding: 22px 17px;
+    }
+
+    .p2p-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ranking-controls,
+    .ranking-controls .selector-control {
+        width: 100%;
+    }
+
+    .ranking-controls .btn {
+        flex: 1;
+    }
 }
