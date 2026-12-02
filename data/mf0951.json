@@ -1,0 +1,309 @@
+```json
+{
+  "titulo": "Programación y JavaScript",
+  "descripcion": "Evaluación de conocimientos sobre fundamentos de programación, algoritmos y JavaScript.",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué estructura comprueba una condición antes de ejecutar el bloque de código y puede no ejecutarlo ninguna vez?",
+      "traduccion": "¿Qué estructura comprueba una condición antes de ejecutar el bloque de código y puede no ejecutarlo ninguna vez?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "while",
+          "traduccion": "Bucle while",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "do...while",
+          "traduccion": "Bucle do...while",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "for",
+          "traduccion": "Bucle for",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "if",
+          "traduccion": "Estructura condicional if",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se denomina el proceso mediante el cual se repite un conjunto de instrucciones de un algoritmo o programa?",
+      "traduccion": "¿Cómo se denomina el proceso mediante el cual se repite un conjunto de instrucciones de un algoritmo o programa?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Declaración",
+          "traduccion": "Declaración de variables",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Iteración",
+          "traduccion": "Iteración o repetición",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Asignación",
+          "traduccion": "Asignación de valores",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Compilación",
+          "traduccion": "Compilación de código",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿En qué partes de un documento HTML podemos incluir código JavaScript mediante el elemento <script>?",
+      "traduccion": "¿En qué partes de un documento HTML podemos incluir código JavaScript mediante el elemento <script>?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "En el elemento <head> o en el <body>.",
+          "traduccion": "En la cabecera o en el cuerpo del documento",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Únicamente en el <head>",
+          "traduccion": "Solo en la cabecera",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Únicamente fuera del documento HTML",
+          "traduccion": "Solo fuera del documento",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "En el elemento <title>",
+          "traduccion": "En el título del documento",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué método añade un elemento al final de un array llamado colores?",
+      "traduccion": "¿Qué método añade un elemento al final de un array llamado colores?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "colores.pop()",
+          "traduccion": "Método pop",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "colores.push()",
+          "traduccion": "Método push",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "colores.shift()",
+          "traduccion": "Método shift",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "colores.unshift()",
+          "traduccion": "Método unshift",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se denomina el proceso de creación de una variable?",
+      "traduccion": "¿Cómo se denomina el proceso de creación de una variable?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Modificación",
+          "traduccion": "Modificación de valor",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Declaración",
+          "traduccion": "Declaración de variable",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Invocación",
+          "traduccion": "Invocación de función",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Instanciación",
+          "traduccion": "Instanciación de objetos",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué significan las siglas POO?",
+      "traduccion": "¿Qué significan las siglas POO?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Programación Orientada a Objetos",
+          "traduccion": "Programación Orientada a Objetos",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Proceso Organizado por Ordenador",
+          "traduccion": "Proceso Organizado por Ordenador",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Plataforma de Operaciones Online",
+          "traduccion": "Plataforma de Operaciones Online",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Pautas para Operar Objetos",
+          "traduccion": "Pautas para Operar Objetos",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué operador permite restar un valor a una variable y guardar el resultado en ella?",
+      "traduccion": "¿Qué operador permite restar un valor a una variable y guardar el resultado en ella?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "+=",
+          "traduccion": "Operador de suma y asignación",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "-=",
+          "traduccion": "Operador de resta y asignación",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "*=",
+          "traduccion": "Operador de multiplicación y asignación",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "=",
+          "traduccion": "Operador de asignación simple",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué elemento nos permite decir lo mismo que los algoritmos pero a partir de símbolos?",
+      "traduccion": "¿Qué elemento nos permite decir lo mismo que los algoritmos pero a partir de símbolos?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Diagrama de flujo.",
+          "traduccion": "Diagrama de flujo",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Hoja de estilos",
+          "traduccion": "Hoja de estilos CSS",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Estructura condicional",
+          "traduccion": "Estructura condicional",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Matriz de datos",
+          "traduccion": "Matriz de datos",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué estructura garantiza que el bloque de código se ejecute al menos una vez, aunque la condición sea falsa?",
+      "traduccion": "¿Qué estructura garantiza que el bloque de código se ejecute al menos una vez, aunque la condición sea falsa?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "while",
+          "traduccion": "Bucle while",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "do...while",
+          "traduccion": "Bucle do...while",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "for",
+          "traduccion": "Bucle for",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "if",
+          "traduccion": "Condicional if",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué operador se utiliza para asignar un valor a una variable?",
+      "traduccion": "¿Qué operador se utiliza para asignar un valor a una variable?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "==",
+          "traduccion": "Comparador de igualdad no estricta",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "===",
+          "traduccion": "Comparador de igualdad estricta",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "=",
+          "traduccion": "Operador de asignación",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "=>",
+          "traduccion": "Operador de función flecha",
+          "correcta": false
+        }
+      ]
+    }
+  ]
+}
+
+```
