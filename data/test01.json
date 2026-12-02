@@ -1,0 +1,309 @@
+```json
+{
+  "titulo": "Bases de Datos y SQL",
+  "descripcion": "Evaluación de conocimientos sobre fundamentos de bases de datos relacionales, consultas y SQL.",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué sentencia SQL se utiliza para recuperar datos de una base de datos?",
+      "traduccion": "¿Qué sentencia SQL se utiliza para recuperar datos de una base de datos?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "GET",
+          "traduccion": "Sentencia GET",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "SELECT",
+          "traduccion": "Sentencia SELECT",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "EXTRACT",
+          "traduccion": "Sentencia EXTRACT",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "OPEN",
+          "traduccion": "Sentencia OPEN",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se denomina la columna o conjunto de columnas que identifica de forma única a cada fila de una tabla?",
+      "traduccion": "¿Cómo se denomina la columna o conjunto de columnas que identifica de forma única a cada fila de una tabla?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Clave foránea",
+          "traduccion": "Foreign Key",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Clave primaria",
+          "traduccion": "Primary Key",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Índice secundario",
+          "traduccion": "Secondary Index",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Restricción única",
+          "traduccion": "Unique Constraint",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué cláusula se utiliza en SQL para filtrar los registros obtenidos mediante una consulta?",
+      "traduccion": "¿Qué cláusula se utiliza en SQL para filtrar los registros obtenidos mediante una consulta?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "FILTER",
+          "traduccion": "Cláusula FILTER",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "WHERE",
+          "traduccion": "Cláusula WHERE",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "HAVING",
+          "traduccion": "Cláusula HAVING",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "LIMIT",
+          "traduccion": "Cláusula LIMIT",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué tipo de relación se establece cuando un registro de una tabla se relaciona con múltiples registros de otra, y viceversa?",
+      "traduccion": "¿Qué tipo de relación se establece cuando un registro de una tabla se relaciona con múltiples registros de otra, y viceversa?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Uno a uno",
+          "traduccion": "Relación One-to-One",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "Uno a muchos",
+          "traduccion": "Relación One-to-Many",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "Muchos a muchos",
+          "traduccion": "Relación Many-to-Many",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Jerárquica",
+          "traduccion": "Relación Jerárquica",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué sentencia SQL se emplea para insertar nuevos registros en una tabla?",
+      "traduccion": "¿Qué sentencia SQL se emplea para insertar nuevos registros en una tabla?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "ADD RECORD",
+          "traduccion": "Sentencia ADD RECORD",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "INSERT INTO",
+          "traduccion": "Sentencia INSERT INTO",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "UPDATE",
+          "traduccion": "Sentencia UPDATE",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "NEW",
+          "traduccion": "Sentencia NEW",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué significan las siglas SQL?",
+      "traduccion": "¿Qué significan las siglas SQL?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Structured Query Language",
+          "traduccion": "Structured Query Language",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Simple Question Layer",
+          "traduccion": "Simple Question Layer",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "System Quality Logic",
+          "traduccion": "System Quality Logic",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "Sequential Query Link",
+          "traduccion": "Sequential Query Link",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué cláusula se utiliza para ordenar los resultados de una consulta SQL?",
+      "traduccion": "¿Qué cláusula se utiliza para ordenar los resultados de una consulta SQL?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "SORT BY",
+          "traduccion": "Cláusula SORT BY",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "ORDER BY",
+          "traduccion": "Cláusula ORDER BY",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "GROUP BY",
+          "traduccion": "Cláusula GROUP BY",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "ARRANGE",
+          "traduccion": "Cláusula ARRANGE",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué operador lógico en SQL se utiliza para combinar condiciones donde todas deben cumplirse?",
+      "traduccion": "¿Qué operador lógico en SQL se utiliza para combinar condiciones donde todas deben cumplirse?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "OR",
+          "traduccion": "Operador lógico OR",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "AND",
+          "traduccion": "Operador lógico AND",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "NOT",
+          "traduccion": "Operador lógico NOT",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "XOR",
+          "traduccion": "Operador lógico XOR",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué sentencia SQL permite modificar datos existentes en una tabla?",
+      "traduccion": "¿Qué sentencia SQL permite modificar datos existentes en una tabla?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "MODIFY",
+          "traduccion": "Sentencia MODIFY",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "UPDATE",
+          "traduccion": "Sentencia UPDATE",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "ALTER",
+          "traduccion": "Sentencia ALTER",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "CHANGE",
+          "traduccion": "Sentencia CHANGE",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué función de agregación en SQL se utiliza para contar el número de filas que coinciden con una consulta?",
+      "traduccion": "¿Qué función de agregación en SQL se utiliza para contar el número de filas que coinciden con una consulta?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "SUM()",
+          "traduccion": "Función SUM",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "TOTAL()",
+          "traduccion": "Función TOTAL",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "COUNT()",
+          "traduccion": "Función COUNT",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "NUMBER()",
+          "traduccion": "Función NUMBER",
+          "correcta": false
+        }
+      ]
+    }
+  ]
+}
+
+```

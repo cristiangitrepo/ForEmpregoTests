@@ -1,0 +1,306 @@
+{
+  "titulo": "Selectores DOM en JavaScript",
+  "descripcion": "Evaluación de conocimientos sobre métodos de selección del DOM en JavaScript.",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué devuelve document.querySelector('#form-suma')?",
+      "traduccion": "¿Qué devuelve document.querySelector('#form-suma')?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "El primer formulario del documento.",
+          "traduccion": "El primer formulario del documento.",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "El elemento form cuyo id es form-suma.",
+          "traduccion": "El elemento form cuyo id es form-suma.",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "Una lista con todos los formularios.",
+          "traduccion": "Una lista con todos los formularios.",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "El elemento output de la suma.",
+          "traduccion": "El elemento output de la suma.",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántos elementos devuelve document.querySelectorAll('form')?",
+      "traduccion": "¿Cuántos elementos devuelve document.querySelectorAll('form')?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "8",
+          "traduccion": "8",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "9",
+          "traduccion": "9",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "10",
+          "traduccion": "10",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "11",
+          "traduccion": "11",
+          "correcta": true
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué elemento selecciona document.querySelector('#form-ciudad input[type=\"number\"]')?",
+      "traduccion": "¿Qué elemento selecciona document.querySelector('#form-ciudad input[type=\"number\"]')?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "El primer input numérico del formulario Ciudad.",
+          "traduccion": "El primer input numérico del formulario Ciudad.",
+          "correcta": true
+        },
+        {
+          "id": 2,
+          "enunciado": "Los dos input numéricos del formulario Ciudad.",
+          "traduccion": "Los dos input numéricos del formulario Ciudad.",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "El formulario Ciudad.",
+          "traduccion": "El formulario Ciudad.",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "El botón Buscar.",
+          "traduccion": "El botón Buscar.",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué devuelve document.querySelector('#salida-formula')?",
+      "traduccion": "¿Qué devuelve document.querySelector('#salida-formula')?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "Un elemento input.",
+          "traduccion": "Un elemento input.",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "El formulario form-formula.",
+          "traduccion": "El formulario form-formula.",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "El elemento output con id salida-formula.",
+          "traduccion": "El elemento output con id salida-formula.",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "Una NodeList.",
+          "traduccion": "Una NodeList.",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué selector obtiene el campo apellido del formulario de usuario?",
+      "traduccion": "¿Qué selector obtiene el campo apellido del formulario de usuario?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "document.querySelector('#form-usuario .usuario-apellido')",
+          "traduccion": "document.querySelector('#form-usuario .usuario-apellido')",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "document.querySelector('#form-usuario apellido')",
+          "traduccion": "document.querySelector('#form-usuario apellido')",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "document.querySelector('#form-usuario input[name=\"usuario-apellido\"]')",
+          "traduccion": "document.querySelector('#form-usuario input[name=\"usuario-apellido\"]')",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "document.querySelectorAll('#form-usuario').value",
+          "traduccion": "document.querySelectorAll('#form-usuario').value",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántos input hay en el formulario MCD y MCM?",
+      "traduccion": "¿Cuántos input hay en el formulario MCD y MCM?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "1",
+          "traduccion": "1",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "2",
+          "traduccion": "2",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "3",
+          "traduccion": "3",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "4",
+          "traduccion": "4",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué devuelve document.querySelectorAll('#form-palindromo input').length?",
+      "traduccion": "¿Qué devuelve document.querySelectorAll('#form-palindromo input').length?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "0",
+          "traduccion": "0",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "1",
+          "traduccion": "1",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "2",
+          "traduccion": "2",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "10",
+          "traduccion": "10",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué elemento selecciona document.querySelector('#form-fibonacci input[name=\"fibonacci-b\"]')?",
+      "traduccion": "¿Qué elemento selecciona document.querySelector('#form-fibonacci input[name=\"fibonacci-b\"]')",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "El input fibonacci-a.",
+          "traduccion": "El input fibonacci-a.",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "El input fibonacci-b.",
+          "traduccion": "El input fibonacci-b.",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "El formulario Fibonacci.",
+          "traduccion": "El formulario Fibonacci.",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "El botón Calcular.",
+          "traduccion": "El botón Calcular.",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Cuántos botones de tipo reset hay en el documento?",
+      "traduccion": "¿Cuántos botones de tipo reset hay en el documento?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "1",
+          "traduccion": "1",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "5",
+          "traduccion": "5",
+          "correcta": false
+        },
+        {
+          "id": 3,
+          "enunciado": "10",
+          "traduccion": "10",
+          "correcta": true
+        },
+        {
+          "id": 4,
+          "enunciado": "20",
+          "traduccion": "20",
+          "correcta": false
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Qué devuelve document.querySelector('#form-suma output').id?",
+      "traduccion": "¿Qué devuelve document.querySelector('#form-suma output').id?",
+      "opciones": [
+        {
+          "id": 1,
+          "enunciado": "form-suma",
+          "traduccion": "form-suma",
+          "correcta": false
+        },
+        {
+          "id": 2,
+          "enunciado": "salida-suma",
+          "traduccion": "salida-suma",
+          "correcta": true
+        },
+        {
+          "id": 3,
+          "enunciado": "suma-a",
+          "traduccion": "suma-a",
+          "correcta": false
+        },
+        {
+          "id": 4,
+          "enunciado": "output",
+          "traduccion": "output",
+          "correcta": false
+        }
+      ]
+    }
+  ]
+}
